@@ -1,0 +1,5 @@
+60 -- Main Street Green Light Time
+50 -- Main Street Car Probability
+30 -- Maple Ave. Green Light Time
+50 -- Maple Ave. Car Probability
+5 -- Number of Cycles
